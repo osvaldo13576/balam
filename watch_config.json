@@ -1,0 +1,21 @@
+{
+  "street_objects": [
+    "auto",
+    "moto",
+    "autobús",
+    "camión",
+    "bicicleta"
+  ],
+  "food_objects": [
+    "botella",
+    "manzana",
+    "plátano",
+    "sándwich",
+    "pizza"
+  ],
+  "office_objects": [
+    "laptop",
+    "silla"
+  ],
+  "cooldown_s": 12.0
+}
